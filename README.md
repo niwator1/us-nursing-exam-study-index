@@ -1,6 +1,9 @@
 # 2026 U.S. Nursing, Pre-Med & AP Exam Rapid-Review Resource Index
 
-An open study syllabus and interactive browser drill index for Medical Terminology, NCLEX/PTCB Top 200 Pharmacology, AP Biology, and U.S. DMV Road Signs — focused on low-friction, tactile review games instead of static flashcard backlogs.
+An open study syllabus, CC BY 4.0 chapter dataset, and interactive browser game index for Medical Terminology, NCLEX/PTCB Top 200 Pharmacology, AP Biology, and U.S. DMV Road Signs — focused on low-friction, tactile origami mini-games instead of static flashcard backlogs.
+
+- **Open Dataset (CC BY 4.0)**: [`us-nursing-ap-study-syllabus-2026.csv`](./us-nursing-ap-study-syllabus-2026.csv) — 34 chapters & 584 verified rapid-recall terms across 4 exam tracks.
+- **Release & Product Changelog**: [OrigamiCram Changelog](https://origamicram.com/changelog/) — transparent release log of study tracks, accessibility fixes, and game updates.
 
 ## Interactive Browser Study Hubs (Zero Login, Ad-Free)
 
@@ -11,13 +14,33 @@ An open study syllabus and interactive browser drill index for Medical Terminolo
 | AP Biology (8 Official Units) | 8 chapters, 128 unit-aligned concepts & processes | [AP Biology Study Game](https://origamicram.com/ap-biology-study-game/) |
 | U.S. DMV Road Signs & Permit Test | 6 chapters, 96 MUTCD regulatory & warning signs | [DMV Road Signs Practice Game](https://origamicram.com/dmv-road-signs-game/) |
 
+## 7 Tactile Origami Mini-Games (Replacing Static Flashcards)
+
+Playable in 4-card micro-rounds with one-hand mobile support, switchable **No-Timer Calm** or **Timed Sprint** mode, and a 15-second no-hint recall check:
+
+1. **Color-Pet Tap** — Rapidly tap the matching color and origami pet card.
+2. **Conveyor Sort** — Swipe right to pack correct terms and left to toss decoys.
+3. **Bubble Avalanche** — Aim and shoot the matching term bubble to trigger a chain pop.
+4. **Origami Black Hole** — Guide the paper vortex to absorb the correct answer block.
+5. **3D Pet Mob** — Steer your origami squad left or right through matching answer gates.
+6. **Blade Slice** — Swipe across flying origami cards to slice the correct match.
+7. **Laser Turret** — Tap or swipe up the matching turret lane to clear the wave.
+
+*(Also includes **3-Min Origami Relay** multi-mode sprints and **Origami Stack** tower alignment.)*
+
 ## Why Tactile Micro-Games Instead of Static Flashcards?
 - **No overdue red backlog**: Built for 48-hour exam crunches with 4-card micro-rounds and 15-second blind recall checks.
 - **Calm mode or timed sprint**: Switch between No-Timer Calm mode and Exam-Speed Sprint mode anytime.
-- **Import your own notes**: Paste existing Quizlet sets or lecture terms directly in the browser on [OrigamiCram](https://origamicram.com/).
+- **Import your own notes**: Paste existing Quizlet sets or lecture terms directly in the browser on [OrigamiCram](https://origamicram.com/) with anytime TXT/CSV export.
 
-## Alternative Comparisons
-- [Quizlet Alternative (No Ads or Recurring Subscription)](https://origamicram.com/quizlet-alternative/)
-- [Anki Alternative for 48-Hour Exam Cramming](https://origamicram.com/anki-alternative/)
+## Objective Study Tool Comparison Guides (Updated Dec 2026)
+- [Anki Cramming Alternative (No 800+ Overdue Backlog)](https://origamicram.com/anki-cramming-alternative/)
+- [Quizlet Alternative with One-Time Payment (No Ads)](https://origamicram.com/quizlet-alternative-one-time-payment/)
+- [Gizmo Alternative with No Energy or Heart Limits](https://origamicram.com/gizmo-alternative-no-energy-limit/)
+- [StudyFetch Alternative Without Annual Auto-Renew](https://origamicram.com/studyfetch-alternative-no-subscription/)
+- [ADHD-Friendly Tactile Study Games](https://origamicram.com/adhd-friendly-study-games/)
+- [Anki vs Quizlet for ADHD & Exam Crunches](https://origamicram.com/anki-vs-quizlet-for-adhd/)
+- [Quizlet Pricing Without a Recurring Subscription](https://origamicram.com/quizlet-pricing-without-subscription/)
+- [Product & Study Game Changelog](https://origamicram.com/changelog/)
 
-Maintained by [OrigamiCram](https://origamicram.com/).
+Maintained by [OrigamiCram](https://origamicram.com/). Data index released under CC BY 4.0.
