@@ -26,7 +26,7 @@ Playable in 4-card micro-rounds with one-hand mobile support, switchable **No-Ti
 6. **Blade Slice** — Swipe across flying origami cards to slice the correct match.
 7. **Laser Turret** — Tap or swipe up the matching turret lane to clear the wave.
 
-*(Also includes **3-Min Origami Relay** multi-mode sprints and **Origami Stack** tower alignment.)*
+*(Also includes **3-Min Origami Relay** multi-mode sprints and **Origami Stack** tower alignment. Play free in the **[Interactive Origami Game Arena](https://origamicram.com/arena/)** or unlock all 7 tactile origami mini-games with a **[One-Time $12.99 Lifetime Pass — No Auto-Renew](https://origamicram.com/pricing/)**.)*
 
 ## Why Tactile Micro-Games Instead of Static Flashcards?
 - **No overdue red backlog**: Built for 48-hour exam crunches with 4-card micro-rounds and 15-second blind recall checks.
@@ -34,6 +34,7 @@ Playable in 4-card micro-rounds with one-hand mobile support, switchable **No-Ti
 - **Import your own notes**: Paste existing Quizlet sets or lecture terms directly in the browser on [OrigamiCram](https://origamicram.com/) with anytime TXT/CSV export.
 
 ## Objective Study Tool Comparison Guides (Updated Dec 2026)
+- [Knowt Alternative with One-Time Payment (No Monthly Subscription)](https://origamicram.com/knowt-alternative-one-time-payment/)
 - [Anki Cramming Alternative (No 800+ Overdue Backlog)](https://origamicram.com/anki-cramming-alternative/)
 - [Quizlet Alternative with One-Time Payment (No Ads)](https://origamicram.com/quizlet-alternative-one-time-payment/)
 - [Gizmo Alternative with No Energy or Heart Limits](https://origamicram.com/gizmo-alternative-no-energy-limit/)
@@ -41,6 +42,7 @@ Playable in 4-card micro-rounds with one-hand mobile support, switchable **No-Ti
 - [ADHD-Friendly Tactile Study Games](https://origamicram.com/adhd-friendly-study-games/)
 - [Anki vs Quizlet for ADHD & Exam Crunches](https://origamicram.com/anki-vs-quizlet-for-adhd/)
 - [Quizlet Pricing Without a Recurring Subscription](https://origamicram.com/quizlet-pricing-without-subscription/)
+- [All 7 Tactile Origami Mini-Games — One-Time Pricing](https://origamicram.com/pricing/)
 - [Product & Study Game Changelog](https://origamicram.com/changelog/)
 
 Maintained by [OrigamiCram](https://origamicram.com/). Data index released under CC BY 4.0.
